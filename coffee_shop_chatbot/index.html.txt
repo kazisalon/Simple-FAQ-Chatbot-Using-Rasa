@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coffee Shop Chatbot</title>
+    <script src="https://unpkg.com/@rasahq/rasa-chat"></script>
+</head>
+<body>
+    <div id="webchat"></div>
+    <script>
+        WebChat.default.init({
+            selector: "#webchat",
+            initPayload: "/greet",  // Optional: Start with a greet
+            customData: {"language": "en"},
+            socketUrl: "http://localhost:5005",  // Rasa server URL
+            title: "Coffee Haven Chatbot",
+            subtitle: "Ask about hours, menu, etc.",
+            inputTextFieldHint: "Type your message...",
+            profileAvatar: "https://example.com/coffee-icon.png"  // Optional: Add an icon URL
+        });
+    </script>
+</body>
+</html>
